@@ -3,7 +3,7 @@ import java.util.concurrent.TimeoutException
 
 plugins {
 	java
-	id("com.gradleup.shadow") version "9.3.1"
+	id("com.gradleup.shadow") version "9.4.1"
 }
 
 group = "com.technicjelle"
